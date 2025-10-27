@@ -1,0 +1,17 @@
+{
+  "name": "06_07_08_test_framework",
+  "version": "1.0.0",
+  "description": "mac\r ```shell\r rm -rf .venv\r python3 -m venv .venv ; pip install --upgrade pip ; source .venv/bin/activate",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {},
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1",
+    "@types/node": "^24.8.1"
+  }
+}
